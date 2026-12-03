@@ -1,0 +1,11 @@
+# Datos crudos: nunca van al repositorio (ver DATA.md)
+datos/crudos/
+ipums/
+*.dat
+*.dat.gz
+*.dta
+*.sav
+*.xlsx
+__pycache__/
+.venv/
+.pytest_cache/

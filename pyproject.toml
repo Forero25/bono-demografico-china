@@ -1,0 +1,9 @@
+[project]
+name = "bono-demografico-china"
+version = "0.1.0"
+description = "¿Fue el bono demográfico la gran variable del milagro chino?"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "numpy>=1.26", "statsmodels>=0.14", "linearmodels>=6.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
