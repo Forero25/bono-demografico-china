@@ -1,0 +1,155 @@
+{
+  "nota": "Crecimientos logarítmicos anuales. Techo contable, no efecto causal.",
+  "filas": [
+    {
+      "pais": "CHN",
+      "desde": 1980,
+      "hasta": 1990,
+      "crecimiento_y_por_persona": 0.07280772880596409,
+      "producto_por_trabajador": 0.058135880039709334,
+      "participacion_laboral": 0.004533730846074882,
+      "bono_estructura_edades": 0.010138117920179868,
+      "parte_bono": 0.13924507859870774,
+      "parte_bono_y_participacion": 0.2015149903296104,
+      "waps": [
+        0.5950777286393725,
+        0.6585715771771355
+      ]
+    },
+    {
+      "pais": "CHN",
+      "desde": 1990,
+      "hasta": 2000,
+      "crecimiento_y_por_persona": 0.08960611645770751,
+      "producto_por_trabajador": 0.0880369212114255,
+      "participacion_laboral": -0.002275487471836546,
+      "bono_estructura_edades": 0.003844682718118464,
+      "parte_bono": 0.04290647636685701,
+      "parte_bono_y_participacion": 0.017512144352585017,
+      "waps": [
+        0.6585715771771355,
+        0.6843845996313741
+      ]
+    },
+    {
+      "pais": "CHN",
+      "desde": 2000,
+      "hasta": 2010,
+      "crecimiento_y_por_persona": 0.09406322364483,
+      "producto_por_trabajador": 0.09397391944107181,
+      "participacion_laboral": -0.006177413564592504,
+      "bono_estructura_edades": 0.006266717768350927,
+      "parte_bono": 0.06662240061018114,
+      "parte_bono_y_participacion": 0.0009494061578797594,
+      "waps": [
+        0.6843845996313741,
+        0.7286454171475925
+      ]
+    },
+    {
+      "pais": "CHN",
+      "desde": 2010,
+      "hasta": 2019,
+      "crecimiento_y_por_persona": 0.06511538156225151,
+      "producto_por_trabajador": 0.07166896333486189,
+      "participacion_laboral": -0.0016857144037456867,
+      "bono_estructura_edades": -0.004867867368864915,
+      "parte_bono": -0.07475756498809953,
+      "parte_bono_y_participacion": -0.1006456787225497,
+      "waps": [
+        0.7286454171475925,
+        0.6974120490052826
+      ]
+    },
+    {
+      "pais": "CHN",
+      "desde": 1980,
+      "hasta": 2019,
+      "crecimiento_y_por_persona": 0.08078997751654562,
+      "producto_por_trabajador": 0.07811507376758521,
+      "participacion_laboral": -0.0013939264496731503,
+      "bono_estructura_edades": 0.004068830198633548,
+      "parte_bono": 0.05036305645462347,
+      "parte_bono_y_participacion": 0.0331093513228492,
+      "waps": [
+        0.5950777286393725,
+        0.6974120490052826
+      ]
+    },
+    {
+      "pais": "COL",
+      "desde": 1980,
+      "hasta": 1990,
+      "crecimiento_y_por_persona": 0.011808230464117919,
+      "producto_por_trabajador": 0.004898472239167439,
+      "participacion_laboral": 0.00020476529491748608,
+      "bono_estructura_edades": 0.0067049929300330045,
+      "parte_bono": 0.5678236845400079,
+      "parte_bono_y_participacion": 0.5851645804125701,
+      "waps": [
+        0.5630331935106974,
+        0.6020789085113795
+      ]
+    },
+    {
+      "pais": "COL",
+      "desde": 1990,
+      "hasta": 2000,
+      "crecimiento_y_por_persona": 0.007508080380244841,
+      "producto_por_trabajador": -0.004240269046315604,
+      "participacion_laboral": 0.0072673589606328855,
+      "bono_estructura_edades": 0.004480990465927476,
+      "parte_bono": 0.5968223885452528,
+      "parte_bono_y_participacion": 1.5647607419697396,
+      "waps": [
+        0.6020789085113795,
+        0.6296716031506859
+      ]
+    },
+    {
+      "pais": "COL",
+      "desde": 2000,
+      "hasta": 2010,
+      "crecimiento_y_por_persona": 0.02597398435504168,
+      "producto_por_trabajador": 0.011272677145815101,
+      "participacion_laboral": 0.008944016498768631,
+      "bono_estructura_edades": 0.005757290710458135,
+      "parte_bono": 0.22165604751897128,
+      "parte_bono_y_participacion": 0.5660012344764953,
+      "waps": [
+        0.6296716031506859,
+        0.6669875137625538
+      ]
+    },
+    {
+      "pais": "COL",
+      "desde": 2010,
+      "hasta": 2019,
+      "crecimiento_y_por_persona": 0.023458565733979714,
+      "producto_por_trabajador": 0.021467649407259277,
+      "participacion_laboral": -0.0028785308847504667,
+      "bono_estructura_edades": 0.0048694472114709664,
+      "parte_bono": 0.20757651029012297,
+      "parte_bono_y_participacion": 0.08486948218819103,
+      "waps": [
+        0.6669875137625538,
+        0.696868237557105
+      ]
+    },
+    {
+      "pais": "COL",
+      "desde": 1980,
+      "hasta": 2019,
+      "crecimiento_y_por_persona": 0.01702641137435543,
+      "producto_por_trabajador": 0.008013273026974433,
+      "participacion_laboral": 0.003544990502062457,
+      "bono_estructura_edades": 0.0054681478453185856,
+      "parte_bono": 0.32115680310382455,
+      "parte_bono_y_participacion": 0.5293621861478285,
+      "waps": [
+        0.5630331935106974,
+        0.696868237557105
+      ]
+    }
+  ]
+}

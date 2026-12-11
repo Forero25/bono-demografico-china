@@ -1,0 +1,23 @@
+{
+  "wpp": {
+    "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_PopulationBySingleAgeSex_Medium_1950-2023.csv.gz",
+    "licencia": "CC BY 3.0 IGO",
+    "filas": 17538,
+    "paises": 237,
+    "anios": [
+      1950,
+      2023
+    ]
+  },
+  "pwt": {
+    "doi": "doi:10.34894/FABVLR",
+    "archivo": "pwt110.dta",
+    "licencia": "CC BY 4.0",
+    "filas": 13690,
+    "paises": 185,
+    "anios": [
+      1950,
+      2023
+    ]
+  }
+}
