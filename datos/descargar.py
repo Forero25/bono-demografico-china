@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -70,9 +71,8 @@ def archivos_pwt() -> list[dict]:
 
 def elegir_pwt(archivos: list[dict]) -> dict:
     """El archivo principal de datos: un Excel o Stata cuyo nombre empieza por pwt y no es documentación."""
-    cand = [f["dataFile"] for f in archivos
-            if f["dataFile"]["filename"].lower().startswith("pwt")
-            and f["dataFile"]["filename"].lower().endswith((".xlsx", ".dta"))]
+    principal = re.compile(r"^pwt\d+\.(dta|xlsx)$", re.I)  # pwt110.dta o pwt110.xlsx, no los anexos
+    cand = [f["dataFile"] for f in archivos if principal.match(f["dataFile"]["filename"])]
     if not cand:
         nombres = [f["dataFile"]["filename"] for f in archivos]
         sys.exit(f"No encontré el archivo principal de PWT entre: {nombres}")
