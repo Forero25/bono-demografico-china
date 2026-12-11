@@ -29,6 +29,39 @@ Nadie ha estimado el bono chino del periodo 1982-2010 con un instrumento demogr�
 
 El plan de análisis de la capa provincial se registra con fecha en este repositorio antes de estimarla.
 
+## Primer resultado: la contabilidad (capa 1)
+
+El crecimiento del PIB por persona se parte en tres piezas que suman exacto: producto por trabajador,
+participación laboral (ocupados sobre población de 15 a 64 años) y el bono, que es el cambio en la
+proporción de personas en edad de trabajar. Crecimiento logarítmico anual, en puntos porcentuales.
+Lo calcula [`analisis/contabilidad.py`](analisis/contabilidad.py) con PWT 11.0 y WPP 2024; la tabla
+completa está en [`resultados/contabilidad.json`](resultados/contabilidad.json).
+
+| País | Periodo | PIB por persona | Producto por trabajador | Participación | Bono | Parte del bono |
+|---|---|---:|---:|---:|---:|---:|
+| China | 1980-1990 | 7,28 | 5,81 | 0,45 | 1,01 | 14 % |
+| China | 1990-2000 | 8,96 | 8,80 | -0,23 | 0,38 | 4 % |
+| China | 2000-2010 | 9,41 | 9,40 | -0,62 | 0,63 | 7 % |
+| China | 2010-2019 | 6,51 | 7,17 | -0,17 | -0,49 | -7 % |
+| China | 1980-2019 | 8,08 | 7,81 | -0,14 | 0,41 | 5 % |
+| Colombia | 1980-1990 | 1,18 | 0,49 | 0,02 | 0,67 | 57 % |
+| Colombia | 1990-2000 | 0,75 | -0,42 | 0,73 | 0,45 | 60 % |
+| Colombia | 2000-2010 | 2,60 | 1,13 | 0,89 | 0,58 | 22 % |
+| Colombia | 2010-2019 | 2,35 | 2,15 | -0,29 | 0,49 | 21 % |
+| Colombia | 1980-2019 | 1,70 | 0,80 | 0,35 | 0,55 | 32 % |
+
+Qué dice, por ahora:
+
+- En China, el bono mecánico explica una parte pequeña del crecimiento: es mayor en los ochenta y se vuelve
+  negativo en 2010-2019, cuando la proporción en edad de trabajar empieza a caer. Casi todo el crecimiento
+  es producto por trabajador.
+- En Colombia el bono pesa mucho más en proporción, sobre todo porque el crecimiento total fue bajo. Para
+  todo 1980-2019 el bono anual colombiano (0,55 puntos) incluso supera al chino (0,41).
+- Las cuentas nacionales de China en PWT heredan las dudas sobre las cifras oficiales de crecimiento; una
+  prueba de robustez pendiente es repetir la tabla con series alternativas.
+- Esto es un techo contable, no un efecto causal. No incluye los canales indirectos del bono (ahorro,
+  inversión, educación), que son justo los que la capa 2 intenta medir con el instrumento de cohortes.
+
 ## Datos
 
 Todos gratuitos; el detalle, las licencias y lo que no se redistribuye están en [DATA.md](DATA.md).
