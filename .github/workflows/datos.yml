@@ -1,0 +1,39 @@
+name: Datos y contabilidad
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 3 * *"   # una vez al mes
+  push:
+    branches: [main]
+    paths: ["datos/descargar.py", "analisis/**", "tests/**", ".github/workflows/datos.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  datos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      PYTHONUNBUFFERED: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas requests openpyxl pytest
+      - run: python -m pytest -q
+      - uses: actions/cache@v4
+        with:
+          path: datos/crudos
+          key: crudos-wpp2024-pwt110
+      - run: python datos/descargar.py
+      - run: python analisis/contabilidad.py
+      - name: Guardar tablas derivadas
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/wpp_edades.csv datos/pwt.csv datos/control.json resultados/
+          git diff --cached --quiet || (git commit -m "Datos: WPP 2024 y PWT 11.0, contabilidad del bono" && git push)
